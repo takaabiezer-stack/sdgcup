@@ -1,0 +1,6 @@
+{
+  "name": "PEMUDA GENARI - GMIT Nasaret Riumata",
+  "description": "Portal terpadu Pemuda GMIT Nasaret Riumata: jadwal ibadah & pelayan, bahan khotbah, unduh dokumen, kalender, notifikasi ponsel, direktori anggota, dan laporan keuangan terpusat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
